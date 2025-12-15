@@ -97,7 +97,7 @@ func findHole(hs []int, i int, j int, h int) *Hole {
 func main() {
 	var t Table
 
-	hs := []int{3, 1, 4, 7, 2, 6, 5, 2, 3, 4}
+	hs := []int{3, 1, 4, 7, 2, 6, 5, 2, 3, 3}
 	n := len(hs)
 	hmax := slices.Max(hs)
 
